@@ -1,0 +1,38 @@
+{
+  "name": "@issues/luna-swarm",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "vitest run",
+    "run:arm": "tsx --env-file=../../.env src/cli/run-arm.ts",
+    "run:liveclaw": "tsx --env-file=../../.env src/cli/run-liveclaw.ts",
+    "bench": "tsx --env-file=../../.env src/cli/run-benchmark.ts"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "4.0.106",
+    "@ai-sdk/openai": "4.0.119",
+    "@luna/core": "workspace:*",
+    "@luna/generator-anthropic": "workspace:*",
+    "@luna/generator-openai": "workspace:*",
+    "@luna/harness-filesystem": "workspace:*",
+    "@luna/harness-local": "workspace:*",
+    "@luna/llm-cost": "workspace:*",
+    "@luna/resolver-default": "workspace:*",
+    "@luna/result": "workspace:*",
+    "@luna/serializable": "workspace:*",
+    "@luna/telemetry": "workspace:*",
+    "@luna/tool-provider-timeout": "workspace:*",
+    "@luna/tool-provider-truncation": "workspace:*",
+    "ai": "7.0.174",
+    "zod": "4.6.6"
+  },
+  "devDependencies": {
+    "@luna/typescript-config": "workspace:*",
+    "@types/node": "^26.6.1",
+    "tsx": "^4.23.13",
+    "typescript": "7.0.2",
+    "vitest": "^4.1.11"
+  }
+}
